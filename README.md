@@ -22,4 +22,4 @@ I reverse engineered [`anacapad`](https://github.com/BookCatKid/anacapad-interna
 
 I've had [over 100 PRs merged](https://github.com/search?q=author%3ABookCatKid+is%3Apr+is%3Amerged+-user%3ABookCatKid+is%3Apublic&type=pullrequests) outside my own repos. Most are in SoCo and [Home Assistant](https://github.com/home-assistant/core/pulls?q=is%3Apr+author%3ABookCatKid+is%3Amerged). I've also worked on [kmttg](https://github.com/lart2150/kmttg/pull/56), [PyEmVue](https://github.com/magico13/PyEmVue/pull/118), [Alexa Media Player](https://github.com/alandtse/alexa_media_player/pull/3952) and [Roomba+](https://github.com/johnnyh1975/ha_roomba_plus/pull/311).
 
-[♡ Sponsor me on GitHub](https://github.com/sponsors/BookCatKid)
+[![Sponsor me on GitHub](sponsor.svg)](https://github.com/sponsors/BookCatKid)
